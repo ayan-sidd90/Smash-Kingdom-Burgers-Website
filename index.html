@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Smash Kingdom Burgers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SVG placeholders (photo milte hi khud hide ho jate hain) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gBun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2a33a"/><stop offset="1" stop-color="#c46a14"/></linearGradient>
+    <linearGradient id="gPatty" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b3a22"/><stop offset="1" stop-color="#3a1d10"/></linearGradient>
+  </defs>
+  <symbol id="s-top" viewBox="0 0 400 100"><path d="M15 95C15 20 110 2 200 2s185 18 185 93z" fill="url(#gBun)"/><g fill="#fff3d6"><ellipse cx="120" cy="40" rx="9" ry="5" transform="rotate(-20 120 40)"/><ellipse cx="190" cy="25" rx="9" ry="5"/><ellipse cx="265" cy="40" rx="9" ry="5" transform="rotate(20 265 40)"/><ellipse cx="155" cy="62" rx="9" ry="5" transform="rotate(10 155 62)"/><ellipse cx="235" cy="62" rx="9" ry="5" transform="rotate(-10 235 62)"/><ellipse cx="80" cy="68" rx="8" ry="4.5" transform="rotate(-30 80 68)"/><ellipse cx="320" cy="68" rx="8" ry="4.5" transform="rotate(30 320 68)"/></g></symbol>
+  <symbol id="s-lettuce" viewBox="0 0 400 100"><path d="M5 35Q25 5 45 35T85 35T125 35T165 35T205 35T245 35T285 35T325 35T365 35T395 35V62Q375 82 355 62T315 62T275 62T235 62T195 62T155 62T115 62T75 62T35 62T5 62Z" fill="#5fa832"/><path d="M5 35Q25 5 45 35T85 35T125 35T165 35T205 35T245 35T285 35T325 35T365 35T395 35" fill="none" stroke="#86cf4d" stroke-width="5"/></symbol>
+  <symbol id="s-tomato" viewBox="0 0 400 100"><rect x="18" y="30" width="364" height="42" rx="21" fill="#d92b1e"/><rect x="40" y="38" width="320" height="8" rx="4" fill="#f0594a"/></symbol>
+  <symbol id="s-cheese" viewBox="0 0 400 100"><path d="M8 25H392L362 52L335 90L308 52H92L65 90L38 52Z" fill="#ffc21a"/><path d="M8 25H392L388 38H12Z" fill="#ffd95e"/></symbol>
+  <symbol id="s-patty" viewBox="0 0 400 100"><rect x="12" y="22" width="376" height="56" rx="28" fill="url(#gPatty)"/><g stroke="#8a5233" stroke-width="3" stroke-linecap="round"><path d="M60 40l20 8M130 36l24 10M210 42l22 8M290 36l24 10M340 46l16 6"/></g></symbol>
+  <symbol id="s-bottom" viewBox="0 0 400 100"><path d="M15 15H385C385 75 340 92 200 92S15 75 15 15Z" fill="url(#gBun)"/></symbol>
+  <symbol id="s-burger" viewBox="0 0 400 420">
+    <use href="#s-bottom" y="320" width="400" height="100"/><use href="#s-patty" y="262" width="400" height="100"/>
+    <use href="#s-cheese" y="214" width="400" height="100"/><use href="#s-tomato" y="170" width="400" height="100"/>
+    <use href="#s-lettuce" y="130" width="400" height="100"/><use href="#s-top" y="30" width="400" height="100"/>
+  </symbol>
+  <symbol id="s-fries" viewBox="0 0 300 300"><g fill="#ffc21a" stroke="#e29e00"><rect x="70" y="40" width="22" height="150" rx="5" transform="rotate(-12 80 120)"/><rect x="105" y="20" width="22" height="170" rx="5" transform="rotate(-4 115 100)"/><rect x="145" y="14" width="22" height="176" rx="5"/><rect x="185" y="28" width="22" height="162" rx="5" transform="rotate(8 195 100)"/><rect x="215" y="50" width="22" height="140" rx="5" transform="rotate(16 225 120)"/></g><path d="M50 170H250L228 285H72Z" fill="#e63323"/><rect x="110" y="205" width="80" height="34" rx="6" fill="#fff"/></symbol>
+  <symbol id="s-shake" viewBox="0 0 300 300"><path d="M60 80H240L215 285H85Z" fill="#fff" stroke="#14213d" stroke-width="6"/><path d="M68 130H232L222 285H78Z" fill="#8a4b2a"/><path d="M55 80Q150 30 245 80Z" fill="#fff3d6" stroke="#14213d" stroke-width="6"/><circle cx="150" cy="45" r="16" fill="#d92b1e"/><rect x="176" y="2" width="12" height="60" rx="5" fill="#ffb81c" transform="rotate(12 182 30)"/></symbol>
+  <symbol id="s-box" viewBox="0 0 500 320"><path d="M20 90L250 20L480 90V290H20Z" fill="#e63323"/><path d="M20 90L250 160L480 90" fill="none" stroke="#14213d" stroke-width="6"/><rect x="20" y="160" width="460" height="130" fill="#14213d"/><use href="#s-burger" x="40" y="70" width="190" height="200"/><use href="#s-fries" x="250" y="90" width="120" height="120"/><use href="#s-shake" x="370" y="80" width="110" height="130"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a href="#top" class="logo">SMASH<b>KINGDOM</b></a>
+  <nav><a href="#stack">The Stack</a><a href="#lineup">Lineup</a><a href="#menu">Menu</a></nav>
+  <a href="#order" class="btn btn-sm">Order now</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Smashed.<br>Stacked.<br>Crowned.</h1>
+      <p>Hand-pressed patties, melted cheese, toasted buns. Ready in minutes.</p>
+      <a href="#order" class="btn">Order now</a>
+    </div>
+    <div class="slot hero-burger" data-parallax>
+      <svg class="ph" viewBox="0 0 400 420"><use href="#s-burger"/></svg>
+      <img data-img="hero-burger" alt="Smash burger">
+    </div>
+  </section>
+
+  <section class="stack" id="stack">
+    <h2 class="stack-title">The Stack.</h2>
+    <div class="stack-stage">
+      <div class="layer"><div class="slot"><svg class="ph" viewBox="0 0 400 100"><use href="#s-top"/></svg><img data-img="layer-1" alt=""></div><span>Toasted brioche bun</span></div>
+      <div class="layer"><div class="slot"><svg class="ph" viewBox="0 0 400 100"><use href="#s-lettuce"/></svg><img data-img="layer-2" alt=""></div><span>Crisp lettuce</span></div>
+      <div class="layer"><div class="slot"><svg class="ph" viewBox="0 0 400 100"><use href="#s-tomato"/></svg><img data-img="layer-3" alt=""></div><span>Fresh tomato</span></div>
+      <div class="layer"><div class="slot"><svg class="ph" viewBox="0 0 400 100"><use href="#s-cheese"/></svg><img data-img="layer-4" alt=""></div><span>Melted cheddar</span></div>
+      <div class="layer"><div class="slot"><svg class="ph" viewBox="0 0 400 100"><use href="#s-patty"/></svg><img data-img="layer-5" alt=""></div><span>Smashed beef patty</span></div>
+      <div class="layer"><div class="slot"><svg class="ph" viewBox="0 0 400 100"><use href="#s-bottom"/></svg><img data-img="layer-6" alt=""></div><span>Buttered base bun</span></div>
+    </div>
+  </section>
+
+  <section class="lineup" id="lineup">
+    <h2>The Lineup.</h2>
+    <div class="cards">
+      <article class="card"><div class="slot"><svg class="ph" viewBox="0 0 400 420"><use href="#s-burger"/></svg><img data-img="card-1" alt=""></div><h3>Classic Smash</h3><p>Single patty, cheddar, pickles, house sauce.</p><b>$8.50</b></article>
+      <article class="card"><div class="slot"><svg class="ph" viewBox="0 0 400 420"><use href="#s-burger"/></svg><img data-img="card-2" alt=""></div><h3>Double Crown</h3><p>Two patties, double cheese, caramelised onion.</p><b>$11.00</b></article>
+      <article class="card"><div class="slot"><svg class="ph" viewBox="0 0 400 420"><use href="#s-burger"/></svg><img data-img="card-3" alt=""></div><h3>Fire Stack</h3><p>Jalapeños, pepper jack, smoky chilli mayo.</p><b>$10.50</b></article>
+    </div>
+  </section>
+
+  <section class="combo" id="order">
+    <div class="combo-inner">
+      <h2>Game day<br>combo.</h2>
+      <p>Any burger, fries and a thick shake in one box.</p>
+      <a href="#" class="btn btn-light">Order the combo</a>
+    </div>
+    <div class="slot combo-box"><svg class="ph" viewBox="0 0 500 320"><use href="#s-box"/></svg><img data-img="combo" alt="Combo box"></div>
+  </section>
+
+  <section class="menu" id="menu">
+    <h2>The Menu.</h2>
+    <div class="menu-grid">
+      <div class="menu-col">
+        <h3>Burgers</h3>
+        <ul><li><span>Classic Smash</span><i></i><b>$8.50</b></li><li><span>Double Crown</span><i></i><b>$11.00</b></li><li><span>Fire Stack</span><i></i><b>$10.50</b></li><li><span>Crispy Chicken</span><i></i><b>$9.50</b></li></ul>
+      </div>
+      <div class="menu-col">
+        <h3>Sides</h3>
+        <div class="slot sm"><svg class="ph" viewBox="0 0 300 300"><use href="#s-fries"/></svg><img data-img="fries" alt=""></div>
+        <ul><li><span>Timeout Fries</span><i></i><b>$4.00</b></li><li><span>Loaded Fries</span><i></i><b>$6.50</b></li><li><span>Onion Rings</span><i></i><b>$5.00</b></li></ul>
+      </div>
+      <div class="menu-col">
+        <h3>Shakes</h3>
+        <div class="slot sm"><svg class="ph" viewBox="0 0 300 300"><use href="#s-shake"/></svg><img data-img="shake" alt=""></div>
+        <ul><li><span>Chocolate</span><i></i><b>$6.00</b></li><li><span>Vanilla Bean</span><i></i><b>$6.00</b></li><li><span>Strawberry</span><i></i><b>$6.00</b></li></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="logo">SMASH<b>KINGDOM</b></div>
+  <p>12 Main Boulevard, Lahore &nbsp;|&nbsp; Open daily 12 pm to 2 am &nbsp;|&nbsp; 0300 0000000</p>
+  <p class="credit">Food photos from Unsplash (free to use under the Unsplash License).</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
